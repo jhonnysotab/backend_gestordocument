@@ -1,0 +1,12 @@
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\ApplicationContextTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\AuthFlowTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\service\AppointmentServiceTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\service\AuthRateLimiterTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\service\CurrentUserTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\service\CustomOAuth2UserServiceTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\service\DocumentServiceTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\service\ReminderServiceTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\service\ResilientFileStorageServiceTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\service\UserServiceTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\SwaggerIntegrationTest.java
+C:\Users\ADM\Desktop\proyectos\gestor_documento\backend\src\test\java\com\example\documentos\SwaggerProdDisabledTest.java

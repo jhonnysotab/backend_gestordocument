@@ -1,0 +1,14 @@
+com\example\documentos\service\AuthRateLimiterTest$MutableClock.class
+com\example\documentos\SwaggerProdDisabledTest.class
+com\example\documentos\service\ResilientFileStorageServiceTest.class
+com\example\documentos\service\UserServiceTest.class
+com\example\documentos\AuthFlowTest.class
+com\example\documentos\service\CustomOAuth2UserServiceTest.class
+com\example\documentos\service\CurrentUserTest.class
+com\example\documentos\service\ReminderServiceTest.class
+com\example\documentos\SwaggerIntegrationTest.class
+com\example\documentos\service\AppointmentServiceTest.class
+com\example\documentos\service\AuthRateLimiterTest.class
+com\example\documentos\service\CustomOAuth2UserServiceTest$1.class
+com\example\documentos\service\DocumentServiceTest.class
+com\example\documentos\ApplicationContextTest.class
